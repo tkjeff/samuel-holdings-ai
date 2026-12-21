@@ -1,0 +1,20 @@
+@import "tailwindcss";
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; background: #020617; color: white; }
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+@keyframes heroMotion { 0% { transform: scale(1.02) translateY(0); } 100% { transform: scale(1.10) translateY(-1.5%); } }
+@keyframes fadeUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes chatUp { from { opacity: 0; transform: translateY(40px) scale(.97); } to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes glowPulse { 0%,100% { box-shadow: 0 0 18px rgba(34,211,238,.35); } 50% { box-shadow: 0 0 38px rgba(34,211,238,.75); } }
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.animate-floaty { animation: floaty 4s ease-in-out infinite; }
+.animate-hero { animation: heroMotion 14s ease-in-out infinite alternate; }
+.animate-fade-up { animation: fadeUp .8s ease-out both; }
+.animate-chat-up { animation: chatUp .45s cubic-bezier(.2,.9,.3,1.2) both; transform-origin: bottom right; }
+.animate-glow { animation: glowPulse 2.6s ease-in-out infinite; }
+.animate-marquee { animation: marquee 28s linear infinite; }
+.glass { background: rgba(8,20,45,.72); backdrop-filter: blur(10px); border: 1px solid rgba(34,211,238,.35); box-shadow: 0 0 30px rgba(34,211,238,.16); transition: transform .3s, box-shadow .3s; }
+.glass:hover { transform: translateY(-4px); box-shadow: 0 0 42px rgba(34,211,238,.38); }
+.gold { color: #e9c46a; }
+.gold-btn { background: linear-gradient(180deg,#f6d873,#d4a017); color: #0a192f; box-shadow: 0 0 22px rgba(233,196,106,.5); transition: transform .25s; }
+.gold-btn:hover { transform: translateY(-2px) scale(1.03); }

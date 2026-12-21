@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kundiona Surgery | Dr. Innocent Kundiona - Surgeon in Milton Park, Harare</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <img src="logo.png" class="logo-img">
+  <nav><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a></nav>
+  <a class="btn" href="#booking">Book Now</a>
+</header>
+
+<section class="hero">
+  <div>
+    <span class="pill">● Available This Week in Milton Park</span>
+    <h1>Surgery, Without<br>The Stress.</h1>
+    <p>Book in 30 seconds. No long queues. No endless phone calls. Chat with us on WhatsApp and get seen by Dr. Kundiona.</p>
+    <a class="btn big" href="#booking">Book Appointment →</a>
+    <a class="btn white" href="https://wa.me/263784307443">WhatsApp Us</a>
+    <p class="trust">⭐ 4.9 Rated • 1,000+ Patients • Medical Aid Accepted</p>
+  </div>
+  <img src="doctor.jpg" class="hero-img">
+</section>
+
+<section class="quick">
+  <div><b>⚡ Same-Day</b><br>Consultations</div>
+  <div><b>💬 WhatsApp</b><br>Booking & Follow-up</div>
+  <div><b>🏥 Modern</b><br>Milton Park Facility</div>
+  <div><b>🛡️ Safe</b><br>Patient-First Care</div>
+</section>
+
+<section id="services" class="section">
+  <h2>What Can We Help With?</h2>
+  <p>Tap a service to book it instantly on WhatsApp</p>
+  <div class="grid">
+    <div class="card" onclick="quickBook('General Surgery Consultation')"><h3>General Surgery</h3><p>Appendix, hernia, gallbladder & more.</p><span>Book →</span></div>
+    <div class="card" onclick="quickBook('Minor Procedure')"><h3>Minor Procedures</h3><p>Quick, safe, same-day procedures.</p><span>Book →</span></div>
+    <div class="card" onclick="quickBook('Second Opinion')"><h3>Second Opinion</h3><p>Not sure? Get a clear expert opinion.</p><span>Book →</span></div>
+    <div class="card" onclick="quickBook('Post-Op Follow Up')"><h3>Post-Op Care</h3><p>Wound check, recovery & guidance.</p><span>Book →</span></div>
+  </div>
+</section>
+
+<section id="about" class="section grey">
+  <h2>Meet Dr. Innocent Kundiona</h2>
+  <p class="max">Surgeon based in Milton Park, Harare. Known for explaining things clearly, treating patients with respect, and making surgery less scary. <br><br><b>Your photo and full bio go here after approval.</b></p>
+</section>
+
+<section id="reviews" class="section">
+  <h2>What Patients Say</h2>
+  <div class="grid">
+    <div class="card">“Booked on WhatsApp in 1 minute. Dr Kundiona explained everything. No stress.”<br><b>- T. Moyo, 32</b></div>
+    <div class="card">“I was scared of surgery. He made me feel safe and comfortable.”<br><b>- N. Chigumba, 28</b></div>
+    <div class="card">“No long waiting. Professional team in Milton Park.”<br><b>- K. Mutasa, 41</b></div>
+  </div>
+</section>
+
+<section id="booking" class="section grey">
+  <h2>Book Online in 30 Seconds</h2>
+  <p>Fill this, we confirm on WhatsApp. No phone call needed.</p>
+  <form id="bookingForm">
+    <input id="name" placeholder="Full Name" required>
+    <input id="phone" placeholder="WhatsApp Number e.g. 0784307443" required>
+    <select id="service"><option>General Surgery Consultation</option><option>Minor Procedure</option><option>Second Opinion</option><option>Post-Op Follow Up</option></select>
+    <input type="date" id="date" required>
+    <select id="time"><option>Morning (08:00 - 11:00)</option><option>Afternoon (13:00 - 16:00)</option><option>Evening</option></select>
+    <textarea id="msg" placeholder="What is bothering you? (Optional)"></textarea>
+    <button class="btn big">Confirm Booking on WhatsApp</button>
+  </form>
+  <p>Prefer to talk? <a href="https://wa.me/263784307443">Chat on WhatsApp</a></p>
+</section>
+
+<footer>© 2026 Kundiona Surgery • Milton Park, Harare • Designed for Demo</footer>
+
+<button id="chatBtn">💬 Ask Us Anything</button>
+<div id="chatBox" class="hidden">
+  <div class="chat-head">Kundiona Assistant <span id="closeChat">X</span></div>
+  <div id="chatMessages"></div>
+  <div class="chat-input"><input id="chatInput" placeholder="Ask about booking, hours..."><button id="sendChat">Send</button></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -18,3 +18,25 @@ body { font-family: Arial, Helvetica, sans-serif; background: #020617; color: wh
 .gold { color: #e9c46a; }
 .gold-btn { background: linear-gradient(180deg,#f6d873,#d4a017); color: #0a192f; box-shadow: 0 0 22px rgba(233,196,106,.5); transition: transform .25s; }
 .gold-btn:hover { transform: translateY(-2px) scale(1.03); }
+
+@keyframes kenburns{0%{transform:scale(1) translateX(0)}100%{transform:scale(1.12) translateX(-2.5%)}}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.4)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes shine{0%{transform:translateX(-120%) skewX(-18deg)}100%{transform:translateX(240%) skewX(-18deg)}}
+@keyframes progressBar{from{width:0%}to{width:100%}}
+.slide-active{animation:kenburns 5s ease-out forwards}
+.star{position:absolute;border-radius:9999px;background:#a5f3fc;animation:twinkle 2.4s ease-in-out infinite}
+.floaty{animation:floaty 3.5s ease-in-out infinite}
+.shine{animation:shine 3.8s ease-in-out infinite}
+.progress-bar{animation:progressBar 4.5s linear forwards}
+
+@keyframes kenburns{0%{transform:scale(1) translateX(0)}100%{transform:scale(1.12) translateX(-2.5%)}}
+@keyframes twinkle{0%,100%{opacity:.15;transform:scale(.7)}50%{opacity:1;transform:scale(1.4)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes shine{0%{transform:translateX(-120%) skewX(-18deg)}100%{transform:translateX(240%) skewX(-18deg)}}
+@keyframes progressBar{from{width:0%}to{width:100%}}
+.slide-active{animation:kenburns 5s ease-out forwards}
+.star{position:absolute;border-radius:9999px;background:#a5f3fc;animation:twinkle 2.4s ease-in-out infinite}
+.floaty{animation:floaty 3.5s ease-in-out infinite}
+.shine{animation:shine 3.8s ease-in-out infinite}
+.progress-bar{animation:progressBar 4.5s linear forwards}

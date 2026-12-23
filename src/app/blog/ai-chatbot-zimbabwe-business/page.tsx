@@ -1,0 +1,4 @@
+﻿export default function Page(){return(<main style={{maxWidth:850,margin:"auto",padding:"130px 24px 80px",lineHeight:1.9}}>
+<h1>How AI Chatbots Help Zimbabwe Businesses Get More Customers</h1><p>Many Zimbabwe businesses lose customers after hours. A customer messages at 9pm, gets no reply, and buys from a competitor. An AI chatbot answers instantly on your website, explains prices, asks the right questions and sends ready customers to your WhatsApp. For hotels it takes reservations, for clinics it books appointments, for shops it recommends products. The business owner wakes up to qualified leads instead of missed messages.</p>
+<p>SamuEl Holdings.Ai builds websites and AI chatbots for Zimbabwe businesses. <a href="https://wa.me/263784307443" target="_blank">Chat on WhatsApp</a></p>
+</main>)}

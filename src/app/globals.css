@@ -53,3 +53,7 @@ body { font-family: Arial, Helvetica, sans-serif; background: #020617; color: wh
 .typing-dot{animation:typingDot 1.1s ease-in-out infinite}
 
 *{box-sizing:border-box}html,body{overflow-x:hidden;max-width:100%}img{max-width:100%}p,h1,h2,h3,a{overflow-wrap:break-word}
+
+input,textarea,select{background-color:#ffffff!important;color:#020617!important;caret-color:#059669;-webkit-text-fill-color:#020617}input::placeholder,textarea::placeholder{color:#64748b!important;-webkit-text-fill-color:#64748b}input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px #ffffff inset;-webkit-text-fill-color:#020617}
+
+body{background-image:linear-gradient(rgba(2,6,23,.88),rgba(2,6,23,.94)),url('/hero.jpg');background-size:cover;background-position:center;background-attachment:fixed;background-repeat:no-repeat}

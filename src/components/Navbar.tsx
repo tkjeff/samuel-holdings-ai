@@ -5,7 +5,7 @@ export default function Navbar() {
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-6 py-3">
         <nav className="hidden gap-7 text-sm font-bold text-slate-100 lg:flex">
           <a href="/" className="text-emerald-300">Home</a>
-          <a href="/#pricing">Our Products</a>
+          <a href="/products">Products</a>
           <a href="/blog">Blog</a>
         </nav>
         <a href="/" className="flex items-center gap-3">
@@ -24,4 +24,5 @@ export default function Navbar() {
     </header>
   );
 }
+
 

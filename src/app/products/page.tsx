@@ -8,7 +8,7 @@ return(<main className="mx-auto max-w-7xl px-5 pb-24 pt-16">
 <p className="font-extrabold tracking-widest text-emerald-300">PRODUCTS</p>
 <h1 className="mt-4 text-5xl font-black leading-tight sm:text-7xl">Products built to get you <span className="gold">customers.</span></h1>
 <p className="mt-5 max-w-3xl text-xl leading-relaxed text-slate-300">Choose a product, see the exact price, pay 50% deposit to start. Delivery 3-7 days, balance on delivery.</p>
-<input value={q} onChange={e=>setQ(e.target.value)} placeholder="Search website, chatbot, POS..." className="mt-9 w-full max-w-xl rounded-full px-6 py-4 text-slate-900"/>
+<input value={q} onChange={e=>setQ(e.target.value)} placeholder="Search website, chatbot, POS..." className="mt-9 w-full max-w-xl rounded-full bg-white px-6 py-4 font-semibold text-slate-950 placeholder:text-slate-500 outline-none ring-emerald-300 focus:ring-4"/>
 <div className="mt-6 flex flex-wrap gap-3">{categories.map(c=><button key={c} onClick={()=>setCat(c)} className={cat===c?"rounded-full bg-emerald-400 px-5 py-2.5 font-black text-slate-950":"rounded-full border border-cyan-300 px-5 py-2.5 font-bold text-cyan-200"}>{c}</button>)}</div>
 <section className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
 {list.map(p=><article key={p.slug} className="glass flex flex-col overflow-hidden rounded-3xl">
@@ -24,3 +24,4 @@ return(<main className="mx-auto max-w-7xl px-5 pb-24 pt-16">
 </section>
 {list.length===0&&<p className="mt-10 text-xl">No product found. Try another search.</p>}
 </main>)}
+

@@ -14,7 +14,7 @@ if(!form.name.trim()||!form.business.trim()||form.phone.replace(/\D/g,"").length
 setError(""); const r="SH-2026-"+Math.floor(1000+Math.random()*9000); setRef(r);
 const msg=["Hello SamuEl Holdings.Ai, new order "+r,"Product: "+product.name,"Price: "+product.price,"Deposit due today: $"+deposit,"Balance on delivery: $"+balance,"Payment: "+pay,"Name: "+form.name,"Business: "+form.business,"WhatsApp: "+form.phone,"Email: "+(form.email||"-"),"Notes: "+(form.notes||"-"),"Please send payment details and confirm start date."].join("\n");
 window.open("https://wa.me/263784307443?text="+encodeURIComponent(msg),"_blank")};
-const input="mt-2 block w-full rounded-2xl px-4 py-3.5 text-slate-900";
+const input="mt-2 block w-full rounded-2xl bg-white px-4 py-3.5 font-semibold text-slate-950 placeholder:text-slate-500 outline-none ring-emerald-300 focus:ring-4";
 return(<main className="mx-auto max-w-7xl px-5 pb-24 pt-16">
 <a href="/products" className="font-bold text-cyan-300">← Back to Products</a>
 <h1 className="mt-5 text-5xl font-black sm:text-6xl">Checkout</h1>
@@ -46,3 +46,4 @@ return(<main className="mx-auto max-w-7xl px-5 pb-24 pt-16">
 </div></div></aside>
 </div></main>)}
 export default function Page(){return(<Suspense fallback={<main className="p-20 text-center text-xl">Loading checkout...</main>}><Checkout/></Suspense>)}
+

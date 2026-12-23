@@ -1,4 +1,4 @@
-import { siteConfig } from "@/config/site";
+﻿import { siteConfig } from "@/config/site";
 export default function Footer() {
   return (
     <footer id="contact" className="border-t border-cyan-400/25 bg-[#020617]">
@@ -8,6 +8,7 @@ export default function Footer() {
         <a href={"https://wa.me/" + siteConfig.whatsapp} target="_blank" className="rounded-full border border-amber-300 px-6 py-3 font-extrabold text-amber-200 shadow-[0_0_18px_rgba(233,196,106,.45)]">Get Your Free Consultation</a>
       </div>
       <p className="pb-6 text-center text-xs text-slate-500">(c) {new Date().getFullYear()} {siteConfig.legal} - {siteConfig.motto}</p>
-    </footer>
+    <div style={{textAlign:"center",padding:"18px",display:"flex",gap:22,justifyContent:"center",flexWrap:"wrap"}}><a href="/about">About</a><a href="/blog">Blog</a><a href="/privacy">Privacy Policy</a><a href="/contact">Contact</a></div></footer>
   );
 }
+

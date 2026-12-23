@@ -62,3 +62,4 @@ body{background:#020617}
 body::before{content:"";position:fixed;inset:-4%;z-index:-1;background-image:linear-gradient(rgba(2,6,23,.86),rgba(2,6,23,.94)),url('/hero.jpg');background-size:cover;background-position:center;animation:heroBgMotion 32s ease-in-out infinite alternate;will-change:transform}
 @keyframes heroBgMotion{0%{transform:scale(1) translateX(0) translateY(0)}50%{transform:scale(1.08) translateX(-1.8%) translateY(-1%)}100%{transform:scale(1.14) translateX(1.8%) translateY(1%)}}
 @media (prefers-reduced-motion:reduce){body::before{animation:none}}
+@keyframes goldFlicker{0%,100%{box-shadow:0 0 18px rgba(251,191,36,.9),0 0 45px rgba(251,191,36,.45)}8%{box-shadow:0 0 6px rgba(251,191,36,.35)}14%{box-shadow:0 0 30px rgba(252,211,77,1),0 0 75px rgba(251,191,36,.7)}22%{box-shadow:0 0 10px rgba(251,191,36,.4)}30%,70%{box-shadow:0 0 26px rgba(251,191,36,.95),0 0 65px rgba(251,191,36,.55)}} .gold-flicker{animation:goldFlicker 2.2s ease-in-out infinite}

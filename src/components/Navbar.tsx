@@ -14,8 +14,9 @@ return(<header className="sticky top-0 z-40 border-b border-cyan-400/25 bg-slate
 <div className="flex items-center justify-end gap-5 whitespace-nowrap">
 <a href="/about" className={"hidden text-sm font-bold md:block "+cls("/about")}>About Us</a>
 <a href="/contact" className={"hidden text-sm font-bold md:block "+cls("/contact")}>Support</a>
-<a href="/quote" className="rounded-full border border-amber-300 px-4 py-2.5 text-sm font-extrabold text-amber-200">Get a Quote</a>
+<a href="/quote" className="gold-flicker rounded-full bg-amber-300 px-5 py-2.5 text-sm font-black text-slate-950">Get a Quote</a>
 </div></div>
 <nav className="flex justify-center gap-6 border-t border-white/10 px-4 py-2 text-sm font-bold lg:hidden"><a href="/" className={cls("/")}>Home</a><a href="/products" className={cls("/products")}>Products</a><a href="/blog" className={cls("/blog")}>Blog</a><a href="/about" className={cls("/about")}>About</a><a href="/contact" className={cls("/contact")}>Support</a></nav>
 </header>)}
+
 

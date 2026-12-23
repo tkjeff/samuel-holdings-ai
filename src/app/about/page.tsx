@@ -1,28 +1,29 @@
-﻿export default function Page(){return(<main style={{maxWidth:1180,margin:"auto",padding:"120px 24px 90px",lineHeight:1.85}}>
-<p style={{letterSpacing:4,color:"#34d399",fontWeight:800}}>ABOUT SAMUEL HOLDINGS.AI</p>
-<h1 style={{fontSize:"clamp(44px,6vw,76px)",lineHeight:1.05,margin:"14px 0"}}>Engineering the digital future for Zimbabwe business.</h1>
-<p style={{fontSize:20,maxWidth:820,opacity:.9}}>We build professional websites, AI chatbots and business systems that help companies answer faster, book more customers and operate with less manual work.</p>
-<img src="/hero.jpg" alt="SamuEl Holdings.Ai" style={{width:"100%",height:460,objectFit:"cover",borderRadius:28,margin:"36px 0"}}/>
-<h2 style={{fontSize:38}}>What we build</h2>
-<div style={{display:"grid",gridTemplateColumns:"repeat(auto-fit,minmax(260px,1fr))",gap:24,marginTop:28}}>
-{[
-["AI Chatbots","Reservations, sales and support assistants that answer 24/7 and send ready leads to 【entity-WhatsApp¦canonical_name=WhatsApp】."],
-["Professional Websites","Fast, mobile-first websites with clear prices, booking and trust built in."],
-["Business Systems","Booking, dashboards, payments and custom platforms for growing operations."],
-["【entity-WhatsApp¦canonical_name=WhatsApp】 Automation","Instant replies, qualification questions and clean lead summaries for your team."]
-].map(x=><div key={x[0]} style={{border:"1px solid rgba(52,211,153,.35)",borderRadius:22,padding:28,background:"rgba(255,255,255,.04)"}}><h3 style={{fontSize:25}}>{x[0]}</h3><p style={{opacity:.88}}>{x[1]}</p></div>)}
-</div>
-<h2 style={{fontSize:38,marginTop:64}}>Who we help</h2>
-<p style={{fontSize:18}}>Hotels and lodges, clinics and dental surgeries, real estate agencies, retail, schools, churches and service companies across Zimbabwe.</p>
-<h2 style={{fontSize:38}}>How we work</h2>
-<ol style={{fontSize:18}}>
-<li><b>Demo first:</b> see your website or chatbot working before you commit.</li>
-<li><b>Build fast:</b> professional design, real content, mobile-first.</li>
-<li><b>Connect leads:</b> WhatsApp summaries your team can close.</li>
-<li><b>Support and grow:</b> updates, training and improvements as you scale.</li>
-</ol>
-<div style={{border:"1px solid rgba(245,196,81,.5)",borderRadius:24,padding:34,marginTop:48}}>
-<h2 style={{marginTop:0}}>Invest. Grow. Prosper.</h2>
-<p>Tell us what you need, we show you a working demo.</p>
-<a href="https://wa.me/263784307443" target="_blank" style={{display:"inline-block",background:"#00a651",color:"#fff",padding:"15px 28px",borderRadius:999,fontWeight:900,textDecoration:"none"}}>Chat on WhatsApp</a>
-</div></main>)}
+﻿const cards=[
+["/blog/hotel.jpg","Hotels & Lodges","Direct bookings, reservations bot, offers that fill rooms."],
+["/blog/clinic.jpg","Clinics & Dental","Appointments, reminders, patient questions answered 24/7."],
+["/blog/real-estate.jpg","Real Estate","Property enquiries qualified before your agent calls."],
+["/blog/whatsapp.jpg","Retail & Services","WhatsApp sales, catalogues, POS and follow-up automation."]];
+export default function Page(){return(<main className="mx-auto max-w-7xl px-5 pb-24 pt-16 sm:px-6">
+<section className="grid items-center gap-10 lg:grid-cols-2">
+<div className="animate-fade-up"><p className="font-extrabold tracking-[0.35em] text-emerald-300">ABOUT SAMUEL HOLDINGS.AI</p>
+<h1 className="mt-5 text-5xl font-black leading-[1.02] sm:text-7xl">We build digital salesmen that <span className="gold">never sleep.</span></h1>
+<p className="mt-6 text-xl leading-relaxed text-slate-300">Websites, AI chatbots and business systems for Zimbabwe companies that want more bookings, faster replies and less manual work.</p>
+<div className="mt-8 flex flex-wrap gap-4"><a href="/products" className="gold-btn rounded-full px-7 py-3.5 font-black">See Products & Prices</a><a href="https://wa.me/263784307443" target="_blank" className="rounded-full border border-emerald-300 px-7 py-3.5 font-black text-emerald-300">WhatsApp Us</a></div></div>
+<div className="relative"><img src="/hero.jpg" alt="SamuEl Holdings.Ai" className="h- w-full rounded- object-cover"/>
+<div className="glass absolute bottom-5 left-5 right-5 rounded-3xl p-5"><b className="text-2xl">Invest. Grow. Prosper.</b><p className="text-slate-300">Demo first. Pay deposit. Launch in days.</p></div></div>
+</section>
+<section className="mt-14 grid grid-cols-2 gap-4 text-center lg:grid-cols-4">
+{[["24/7","AI replies"],["3-7 days","Typical delivery"],["50%","Deposit to start"],["ZW","Harare based"]].map(x=><div key={x[1]} className="glass rounded-3xl p-7"><b className="text-4xl text-emerald-300">{x[0]}</b><p className="mt-2 text-slate-300">{x[1]}</p></div>)}
+</section>
+<h2 className="mt-20 text-4xl font-black sm:text-5xl">Built for businesses that live on enquiries</h2>
+<section className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+{cards.map(c=><article key={c[1]} className="glass overflow-hidden rounded-3xl"><img src={c[0]} alt={c[1]} className="h-52 w-full object-cover"/><div className="p-6"><h3 className="text-2xl font-black">{c[1]}</h3><p className="mt-3 leading-relaxed text-slate-300">{c[2]}</p></div></article>)}
+</section>
+<section className="mt-20 grid gap-6 lg:grid-cols-3">
+{[["01 Demo first","See your bot or website working before you commit."],["02 Build fast","Professional design, real prices, mobile-first, WhatsApp leads."],["03 Grow","Training, support, reports and upgrades as sales increase."]].map(x=><div key={x[0]} className="rounded-3xl border border-amber-300/40 p-8"><h3 className="text-3xl font-black text-amber-200">{x[0]}</h3><p className="mt-4 text-lg leading-relaxed text-slate-300">{x[1]}</p></div>)}
+</section>
+<section className="mt-16 rounded- bg-emerald-400 p-8 text-[#04150d] sm:p-12">
+<h2 className="text-4xl font-black sm:text-5xl">Your competitor replies in 5 minutes. Can you?</h2>
+<p className="mt-4 max-w-3xl text-xl font-semibold">Get a working demo, choose a package, pay 50% deposit and launch.</p>
+<a href="/products" className="mt-7 inline-block rounded-full bg-[#04150d] px-8 py-4 font-black text-white">Checkout a Product</a>
+</section></main>)}

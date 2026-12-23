@@ -25,3 +25,4 @@ return(<main className="mx-auto max-w-7xl px-5 pb-24 pt-16">
 {list.length===0&&<p className="mt-10 text-xl">No product found. Try another search.</p>}
 </main>)}
 
+

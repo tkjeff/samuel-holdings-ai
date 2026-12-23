@@ -47,3 +47,4 @@ return(<main className="mx-auto max-w-7xl px-5 pb-24 pt-16">
 </div></main>)}
 export default function Page(){return(<Suspense fallback={<main className="p-20 text-center text-xl">Loading checkout...</main>}><Checkout/></Suspense>)}
 
+

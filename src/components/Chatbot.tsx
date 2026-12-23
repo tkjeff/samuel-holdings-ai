@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useEffect, useRef, useState } from "react";
 const options = ["Website", "AI Chatbot", "Website + AI Chatbot", "Online Shop", "POS System", "School / Church System", "Mobile App", "Something Else"];
 const budgets = ["Under $150", "$150 - $400", "$400 - $800", "$800+"];
@@ -11,7 +11,7 @@ export default function Chatbot() {
   const [msgs, setMsgs] = useState<{ from: string; text: string }[]>([{ from: "bot", text: "Hello, welcome to SamuEl Holdings.Ai." }, { from: "bot", text: "How can we help you today?" }]);
   const [d, setD] = useState({ need: "", name: "", business: "", budget: "", timeline: "", phone: "" });
   const bottomRef = useRef<HTMLDivElement>(null);
-  useEffect(() => { const t = setTimeout(() => setOpen(true), 2000); return () => clearTimeout(t); }, []);
+  useEffect(() => { const count = Number(sessionStorage.getItem("sh-page-visits") || "0") + 1; sessionStorage.setItem("sh-page-visits", String(count)); if ((count - 1) % 4 !== 0) return; const t = setTimeout(() => setOpen(true), 2000); return () => clearTimeout(t); }, []);
   useEffect(() => { bottomRef.current?.scrollIntoView({ behavior: "smooth" }); }, [msgs, typing, open]);
   const questions = ["", "Great choice. What is your name?", "What is your business name?", "What budget have you set aside?", "When do you want it ready?", "Last one, your WhatsApp number so we can reply?", "Perfect. Here is your request, tap below and it comes straight to SamuEl."];
   const answer = (value: string) => {
@@ -64,4 +64,5 @@ export default function Chatbot() {
     <p className="bg-white pb-2 text-center text-xs text-slate-400">Powered by SamuEl Holdings.Ai</p>
   </div>;
 }
+
 

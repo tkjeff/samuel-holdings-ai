@@ -57,3 +57,8 @@ body { font-family: Arial, Helvetica, sans-serif; background: #020617; color: wh
 input,textarea,select{background-color:#ffffff!important;color:#020617!important;caret-color:#059669;-webkit-text-fill-color:#020617}input::placeholder,textarea::placeholder{color:#64748b!important;-webkit-text-fill-color:#64748b}input:-webkit-autofill{-webkit-box-shadow:0 0 0 1000px #ffffff inset;-webkit-text-fill-color:#020617}
 
 body{background-image:linear-gradient(rgba(2,6,23,.88),rgba(2,6,23,.94)),url('/hero.jpg');background-size:cover;background-position:center;background-attachment:fixed;background-repeat:no-repeat}
+
+body{background:#020617}
+body::before{content:"";position:fixed;inset:-4%;z-index:-1;background-image:linear-gradient(rgba(2,6,23,.86),rgba(2,6,23,.94)),url('/hero.jpg');background-size:cover;background-position:center;animation:heroBgMotion 32s ease-in-out infinite alternate;will-change:transform}
+@keyframes heroBgMotion{0%{transform:scale(1) translateX(0) translateY(0)}50%{transform:scale(1.08) translateX(-1.8%) translateY(-1%)}100%{transform:scale(1.14) translateX(1.8%) translateY(1%)}}
+@media (prefers-reduced-motion:reduce){body::before{animation:none}}
